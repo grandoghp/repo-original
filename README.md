@@ -28,4 +28,6 @@ El Pull Request propone fusionar `feature/nueva-caracteristica` con `main`. Su d
 
 ## Nota sobre el fork
 
-`https://github.com/ejemplo/repo-original` devolvió 404 al comprobarlo. El origen corregido es `grandoghp/repo-original`, cuyo propietario es la misma cuenta de destino, `grandoghp`. GitHub no permite crear un fork de un repositorio hacia su propia cuenta propietaria. Un clon local no constituye un fork. Para completar esa parte se requiere un repositorio de otra cuenta o una cuenta u organización de destino diferente.
+`https://github.com/ejemplo/repo-original` devolvió 404 al comprobarlo. El usuario corrigió el origen a `grandoghp/repo-original` y proporcionó su segunda cuenta, `rive14-print`, para completar el fork.
+
+Fork creado: [rive14-print/repo-original](https://github.com/rive14-print/repo-original). La página muestra «forked from grandoghp/repo-original» y la API de GitHub confirma `fork: true` y `parent.full_name: grandoghp/repo-original`. Se copió únicamente `main`; el trabajo de la característica y el [Pull Request #1](https://github.com/grandoghp/repo-original/pull/1) permanecen en el repositorio de origen.
